@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Conda environment (if exported locally)
+conda-env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variables — never commit secrets
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights & large files (Stable Diffusion downloads)
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+models/
+huggingface/
+~/.cache/huggingface/
+
+# Generated images
+outputs/
+generated/
+*.png
+*.jpg
+*.jpeg
