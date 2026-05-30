@@ -1,0 +1,8 @@
+# Ignore everything
+*
+
+# Except the lab deliverables
+!README.md
+!lab-multi-modal-output-agent.ipynb
+!.gitignore
+!production/
