@@ -26,3 +26,6 @@ dependencies:
       - requests>=2.32.0
       - ipykernel>=6.29.0
       - jupyter>=1.0.0
+      - protobuf>=4.25.0
+      # optimum-quanto must be installed manually with --no-deps to prevent torch upgrade:
+      # pip install "optimum-quanto<0.2.7" --no-deps
